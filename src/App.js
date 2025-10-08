@@ -1,25 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useEffect, useState } from "react";
+import Player from "./components/Player";
 
-function App() {
+const App = () => {
+  const [songs, setSongs] = useState([]);
+
+  useEffect(() => {
+    fetch("/songs.json")
+      .then((res) => res.json())
+      .then((data) => setSongs(data))
+      .catch((err) => console.error("Failed to load songs:", err));
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <h1>Sam Music Player 🎵</h1>
+      {songs.length > 0 ? <Player songs={songs} /> : <p>Loading songs...</p>}
     </div>
   );
-}
+};
 
 export default App;

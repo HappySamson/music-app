@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Song 1",
+    "artist": "Artist 1",
+    "src": "/songs/song1.mp3",
+    "gradientColors": ["#ff9a9e", "#fad0c4", "#fbc2eb"]
+  },
+  {
+    "id": 2,
+    "title": "Song 2",
+    "artist": "Artist 2",
+    "src": "/songs/song2.mp3",
+    "gradientColors": ["#a1c4fd", "#c2e9fb", "#90be6d"]
+  },
+  {
+    "id": 3,
+    "title": "Song 3",
+    "artist": "Artist 3",
+    "src": "/songs/song3.mp3",
+    "gradientColors": ["#f6d365", "#fda085", "#f94144"]
+  }
+]
